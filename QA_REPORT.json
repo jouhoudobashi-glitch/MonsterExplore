@@ -1,0 +1,42 @@
+{
+  "encounter_audio": {
+    "playing": "orphiaEncounter",
+    "desired": "orphiaEncounter",
+    "position": 0.08126984126984116,
+    "durations": {
+      "orphiaEncounter": 9.038367346938776,
+      "orphiaCapture": 30.040816326530614,
+      "orphiaBattle": 60.02938775510204
+    },
+    "loop": false,
+    "source": "mp3"
+  },
+  "portrait_hold_after_real_audio_end": true,
+  "battle_audio": {
+    "playing": "orphiaBattle",
+    "desired": "orphiaBattle",
+    "position": 1.5818594104308374,
+    "durations": {
+      "orphiaEncounter": 9.038367346938776,
+      "orphiaCapture": 30.040816326530614,
+      "orphiaBattle": 60.02938775510204
+    },
+    "loop": true,
+    "source": "mp3"
+  },
+  "capture_audio": {
+    "playing": "orphiaCapture",
+    "desired": "orphiaCapture",
+    "position": 0.011609977324264165,
+    "durations": {
+      "orphiaEncounter": 9.038367346938776,
+      "orphiaCapture": 30.040816326530614,
+      "orphiaBattle": 60.02938775510204
+    },
+    "loop": false,
+    "source": "mp3"
+  },
+  "capture_stage_3s": true,
+  "capture_skip_and_storage": true,
+  "errors": []
+}

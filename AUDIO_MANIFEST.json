@@ -1,0 +1,20 @@
+{
+  "encounter.mp3": {
+    "source": "オルフィア遭遇.mp3",
+    "duration_seconds": 9.03835,
+    "sha256": "1130e24d1ca81379a83f51d5749611335310c1c06b35f6d77eeffa48b5231dc6",
+    "bytes": 361534
+  },
+  "battle.mp3": {
+    "source": "オルフィア戦闘.mp3",
+    "duration_seconds": 60.029375,
+    "sha256": "343430cc42998ec95d1c9d9ae53510f91a33a4ee8fa9ab93312a99899b697e71",
+    "bytes": 2401175
+  },
+  "capture.mp3": {
+    "source": "オルフィア捕獲.mp3",
+    "duration_seconds": 30.0408,
+    "sha256": "4bb069ccce206f1f791896a5d801f61d2a6bee7a65d999c0c9ae7ba4aa201acc",
+    "bytes": 1201632
+  }
+}
