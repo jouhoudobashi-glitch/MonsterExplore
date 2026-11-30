@@ -1,8 +1,8 @@
-// MONSTER EXPLORE 0.45 - master completion. Game rules unchanged.
-const CACHE='monster-explore-0.45-master-completion-v1';
+// MONSTER EXPLORE 0.48 - haru ground footprint and hit detection.
+const CACHE='monster-explore-0.48-haru-ground-hit-v1';
 const PREFIX='monster-explore-';
 const MOTION_VERSION='7.2.32';
-const MARKER='content="0.45-master-completion"';
+const MARKER='content="0.48-haru-ground-hit"';
 const root=new URL('./',self.registration.scope).href;
 const shell=new URL('index.html',root).href;
 const rootPath=new URL(root).pathname;
