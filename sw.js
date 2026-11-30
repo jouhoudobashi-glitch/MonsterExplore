@@ -1,8 +1,8 @@
-// MONSTER EXPLORE 0.48 - haru ground footprint and hit detection.
-const CACHE='monster-explore-0.48-haru-ground-hit-v1';
+// MONSTER EXPLORE 0.49 - counter impact and knockback.
+const CACHE='monster-explore-0.49-counter-impact-v1';
 const PREFIX='monster-explore-';
 const MOTION_VERSION='7.2.32';
-const MARKER='content="0.48-haru-ground-hit"';
+const MARKER='content="0.49-counter-impact"';
 const root=new URL('./',self.registration.scope).href;
 const shell=new URL('index.html',root).href;
 const rootPath=new URL(root).pathname;
